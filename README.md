@@ -10,10 +10,16 @@
 https://raw.githubusercontent.com/zlk1216/gkd-subscription/main/dist/gkd.json5
 ```
 
-**jsDelivr 加速源（免翻墙，可能有缓存延迟）**
+**jsDelivr 加速源（免翻墙，可能有短暂缓存延迟）**
 
 ```
 https://fastly.jsdelivr.net/gh/zlk1216/gkd-subscription@main/dist/gkd.json5
+```
+
+**备用实时代理（上面两条打不开时使用）**
+
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/zlk1216/gkd-subscription/main/dist/gkd.json5
 ```
 
 ## 规则统计
